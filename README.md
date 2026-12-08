@@ -1,34 +1,22 @@
-# MickoD
-Welcome to my portfolio! I'm Micko D, a developer skilled in web and mobile development, offering services in web development, mobile apps, UI/UX design, graphic design, and video editing. Let's connect for opportunities!
+# Micko Domingo — Portfolio
 
-Welcome to My Portfolio
-Hello! I'm Micko Domingo, a passionate developer specializing in web and mobile development. With a BSIT focused on web and mobile development, and additional coursework in cybersecurity and system administration, I have a strong foundation in various technologies.
+Full-stack developer (Laravel, Next.js, Flutter) building production, HR, construction and distribution systems at Rich-Tek IT Solutions Corporation.
 
-About Me
-I am a versatile developer with experience in:
+- Live site: open `index.html`
+- Resume: click **Save resume as PDF** on the site (prints a one-page resume)
+- Light and dark mode follow your system setting, with a toggle in the header
 
-Web Development: HTML, CSS, JavaScript, PHP, Laravel, WordPress, Shopify
-Mobile Development: Flutter, Java
-Programming Languages: Python, Java
-Databases: MySQL
-I completed an internship at iPhiTech IT and Digital Solutions Corporation, where I designed and developed e-commerce solutions using WordPress and Shopify. My knowledge is further enhanced by an online coding course on freeCodeCamp and solving problems on LeetCode.
+## Contact
 
-Services I Offer
-Beyond development, I offer:
+- mickodomingo16@gmail.com
+- https://www.linkedin.com/in/mickod16/
+- https://github.com/Micko-D
 
-Web Development: Responsive and dynamic websites
-Mobile Development: Engaging mobile applications for Android and iOS
-UI/UX Design: Intuitive user interfaces for web and mobile apps
-Graphic Design: Stunning Graphics for Digital Platforms
-Video Editing: High-quality video content
-Projects
-My portfolio showcases various projects, including web applications built with HTML and CSS, dynamic websites with Laravel, and e-commerce platforms using Shopify and WordPress.
+## Structure
 
-Let's Connect
-I'm open to new opportunities and collaborations. Feel free to reach out!
-
-https://www.linkedin.com/in/mickod16/
-
-mickodomingo16@gmail.com
-
-Thank you for visiting my portfolio!
+```
+index.html        page content
+styles/main.css   design tokens, layout, dark mode, print resume
+scripts/main.js   theme toggle, hero prompt, print button
+assets/           logo and portrait
+```
